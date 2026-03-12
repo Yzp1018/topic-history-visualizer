@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "topic": "GANs",
+    "created_at": "2026-03-12T14:30:00",
+    "source_count": {
+      "github": 5,
+      "arxiv": 5,
+      "wiki": 1
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "year": 2014,
+      "event": "GANs提出",
+      "description": "Ian Goodfellow等人提出生成对抗网络（GANs）",
+      "person": "Ian Goodfellow et al.",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/1406.2661",
+      "size": 35
+    },
+    {
+      "id": 2,
+      "year": 2015,
+      "event": "DCGAN提出",
+      "description": "Radford等人提出深度卷积生成对抗网络（DCGAN）",
+      "person": "Alec Radford et al.",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/1511.06434",
+      "size": 30
+    },
+    {
+      "id": 3,
+      "year": 2016,
+      "event": "WGAN提出",
+      "description": "Wasserstein GAN提出，改善训练稳定性",
+      "person": "Martin Arjovsky et al.",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/1701.07875",
+      "size": 28
+    },
+    {
+      "id": 4,
+      "year": 2017,
+      "event": "StyleGAN提出",
+      "description": "NVIDIA提出StyleGAN，实现风格迁移生成",
+      "person": "Tero Karras et al.",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/1812.04948",
+      "size": 32
+    },
+    {
+      "id": 5,
+      "year": 2018,
+      "event": "StyleGAN2发布",
+      "description": "NVIDIA发布StyleGAN2，改进生成质量",
+      "person": "Tero Karras et al.",
+      "source": "GitHub",
+      "link": "https://github.com/NVlabs/stylegan2",
+      "size": 30
+    },
+    {
+      "id": 6,
+      "year": 2019,
+      "event": "BigGAN提出",
+      "description": "DeepMind提出BigGAN，大规模图像生成",
+      "person": "Andrew Brock et al.",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/1809.11096",
+      "size": 28
+    },
+    {
+      "id": 7,
+      "year": 2020,
+      "event": "GAN逆映射进展",
+      "description": "GAN逆映射技术取得重要进展",
+      "person": "多个研究团队",
+      "source": "arXiv",
+      "link": "https://arxiv.org/abs/2004.00097",
+      "size": 25
+    },
+    {
+      "id": 8,
+      "year": 2021,
+      "event": "扩散模型兴起",
+      "description": "扩散模型开始替代GAN成为主流生成模型",
+      "person": "多个研究团队",
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "size": 30
+    }
+  ],
+  "edges": [
+    {
+      "source": 1,
+      "target": 2,
+      "relation": "后续发展",
+      "year_diff": 1
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "relation": "后续发展",
+      "year_diff": 1
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "relation": "后续发展",
+      "year_diff": 1
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "relation": "直接后续",
+      "year_diff": 1
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "relation": "后续发展",
+      "year_diff": 1
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "relation": "后续发展",
+      "year_diff": 1
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "relation": "长期影响",
+      "year_diff": 1
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2014,
+      "event": "GANs提出",
+      "description": "Ian Goodfellow等人提出生成对抗网络（GANs）"
+    },
+    {
+      "year": 2015,
+      "event": "DCGAN提出",
+      "description": "Radford等人提出深度卷积生成对抗网络（DCGAN）"
+    },
+    {
+      "year": 2016,
+      "event": "WGAN提出",
+      "description": "Wasserstein GAN提出，改善训练稳定性"
+    },
+    {
+      "year": 2017,
+      "event": "StyleGAN提出",
+      "description": "NVIDIA提出StyleGAN，实现风格迁移生成"
+    },
+    {
+      "year": 2018,
+      "event": "StyleGAN2发布",
+      "description": "NVIDIA发布StyleGAN2，改进生成质量"
+    },
+    {
+      "year": 2019,
+      "event": "BigGAN提出",
+      "description": "DeepMind提出BigGAN，大规模图像生成"
+    },
+    {
+      "year": 2020,
+      "event": "GAN逆映射进展",
+      "description": "GAN逆映射技术取得重要进展"
+    },
+    {
+      "year": 2021,
+      "event": "扩散模型兴起",
+      "description": "扩散模型开始替代GAN成为主流生成模型"
+    }
+  ]
+}

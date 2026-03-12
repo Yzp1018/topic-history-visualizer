@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>人工智能发展史 - 酷炫时间轴</title>
+    <meta charset="UTF-8">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        #timeline {
+            width: 100%;
+            height: 500px;
+        }
+        .event-info {
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 10px;
+            display: none;
+        }
+        .event-info.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 人工智能发展史 - 酷炫时间轴</h1>
+        <div id="timeline"></div>
+        <div id="event-info" class="event-info"></div>
+    </div>
+
+    <script>
+        var timelineData = [{"year": 1950, "event": "图灵测试提出", "description": "艾伦·图灵提出图灵测试，定义机器智能的标准"}, {"year": 1956, "event": "达特茅斯会议", "description": "达特茅斯会议，人工智能概念正式提出"}, {"year": 1958, "event": "感知机提出", "description": "罗森布拉特提出感知机，早期神经网络模型"}, {"year": 1969, "event": "AI寒冬开始", "description": "明斯基和佩珀特出版《感知机》，揭示局限性"}, {"year": 1980, "event": "专家系统兴起", "description": "专家系统在医疗、金融等领域应用"}, {"year": 1986, "event": "反向传播算法", "description": "Rumelhart等人提出反向传播算法"}, {"year": 1997, "event": "LSTM提出", "description": "Hochreiter和Schmidhuber提出LSTM"}, {"year": 2006, "event": "深度学习突破", "description": "Hinton提出深度信念网络，深度学习复兴"}, {"year": 2012, "event": "AlexNet突破", "description": "AlexNet在ImageNet竞赛中取得突破"}, {"year": 2014, "event": "GANs提出", "description": "Ian Goodfellow提出生成对抗网络"}, {"year": 2015, "event": "ResNet提出", "description": "微软提出ResNet，解决深度网络训练问题"}, {"year": 2017, "event": "Transformer提出", "description": "Google提出Transformer架构"}, {"year": 2018, "event": "BERT发布", "description": "Google发布BERT预训练模型"}, {"year": 2019, "event": "GPT-2发布", "description": "OpenAI发布GPT-2语言模型"}, {"year": 2020, "event": "GPT-3发布", "description": "OpenAI发布GPT-3，1750亿参数"}, {"year": 2021, "event": "DALL·E发布", "description": "OpenAI发布DALL·E图像生成模型"}, {"year": 2022, "event": "ChatGPT发布", "description": "OpenAI发布ChatGPT，引发AI热潮"}, {"year": 2023, "event": "GPT-4发布", "description": "OpenAI发布GPT-4，多模态能力"}, {"year": 2024, "event": "多模态大模型", "description": "多模态大模型成为主流"}, {"year": 2025, "event": "AI Agent兴起", "description": "AI Agent成为新热点"}];
+        
+        var years = timelineData.map(d => d.year);
+        var events = timelineData.map(d => d.event);
+        
+        var data = [{
+            x: years,
+            y: events,
+            mode: 'markers+text',
+            type: 'scatter',
+            text: events,
+            textposition: 'top center',
+            marker: {
+                size: 15,
+                color: years.map((year, i) => 'rgb(' + (102 + i*8) + ',' + (126 + i*5) + ',' + (234 - i*3) + ')'),
+                line: { color: 'white', width: 2 }
+            },
+            hoverinfo: 'text',
+            hovertext: timelineData.map(d => d.year + ': ' + d.event)
+        }];
+        
+        var layout = {
+            title: '人工智能发展史 发展时间轴',
+            xaxis: { title: '年份', dtick: 5 },
+            yaxis: { title: '事件' },
+            height: 500,
+            margin: {l: 150, r: 50, t: 50, b: 50}
+        };
+        
+        Plotly.newPlot('timeline', data, layout);
+        
+        document.getElementById('timeline').on('plotly_click', function(data) {
+            var point = data.points[0];
+            var event = timelineData[point.pointNumber];
+            
+            var infoDiv = document.getElementById('event-info');
+            infoDiv.innerHTML = '<h2>' + event.year + ' - ' + event.event + '</h2>' +
+                               '<p><strong>描述:</strong> ' + (event.description || '无') + '</p>' +
+                               '<p><strong>来源:</strong> ' + (event.source || '未知') + '</p>';
+            infoDiv.classList.add('active');
+        });
+    </script>
+</body>
+</html>

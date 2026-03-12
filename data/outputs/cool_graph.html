@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>人工智能发展史 - 酷炫知识图谱</title>
+    <meta charset="UTF-8">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        #graph {
+            width: 100%;
+            height: 700px;
+        }
+        .node-info {
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 10px;
+            display: none;
+        }
+        .node-info.active {
+            display: block;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .stat-box {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🕸️ 人工智能发展史 - 酷炫知识图谱</h1>
+        <div id="graph"></div>
+        <div id="node-info" class="node-info"></div>
+        <div class="stats">
+            <div class="stat-box">
+                <div style="font-size: 24px; font-weight: bold;">20</div>
+                <div style="font-size: 12px;">节点数量</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size: 24px; font-weight: bold;">22</div>
+                <div style="font-size: 12px;">关系数量</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size: 24px; font-weight: bold;">75</div>
+                <div style="font-size: 12px;">时间跨度</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var nodes = [{"id": 1, "year": 1950, "event": "图灵测试提出", "description": "艾伦·图灵提出图灵测试，定义机器智能的标准", "person": "艾伦·图灵", "source": "Wikipedia", "link": "https://en.wikipedia.org/wiki/Turing_test", "size": 40}, {"id": 2, "year": 1956, "event": "达特茅斯会议", "description": "达特茅斯会议，人工智能概念正式提出", "person": "麦卡锡、明斯基等", "source": "Wikipedia", "link": "https://en.wikipedia.org/wiki/Dartmouth_workshop", "size": 38}, {"id": 3, "year": 1958, "event": "感知机提出", "description": "罗森布拉特提出感知机，早期神经网络模型", "person": "弗兰克·罗森布拉特", "source": "arXiv", "link": "https://arxiv.org/abs/1904.02839", "size": 30}, {"id": 4, "year": 1969, "event": "AI寒冬开始", "description": "明斯基和佩珀特出版《感知机》，揭示局限性", "person": "明斯基、佩珀特", "source": "Wikipedia", "link": "https://en.wikipedia.org/wiki/AI_winter", "size": 32}, {"id": 5, "year": 1980, "event": "专家系统兴起", "description": "专家系统在医疗、金融等领域应用", "person": "多个研究团队", "source": "Wikipedia", "link": "https://en.wikipedia.org/wiki/Expert_system", "size": 28}, {"id": 6, "year": 1986, "event": "反向传播算法", "description": "Rumelhart等人提出反向传播算法", "person": "Rumelhart, Hinton, Williams", "source": "arXiv", "link": "https://arxiv.org/abs/1904.02839", "size": 35}, {"id": 7, "year": 1997, "event": "LSTM提出", "description": "Hochreiter和Schmidhuber提出LSTM", "person": "Hochreiter, Schmidhuber", "source": "arXiv", "link": "https://arxiv.org/abs/1904.02839", "size": 32}, {"id": 8, "year": 2006, "event": "深度学习突破", "description": "Hinton提出深度信念网络，深度学习复兴", "person": "Geoffrey Hinton", "source": "arXiv", "link": "https://arxiv.org/abs/1904.02839", "size": 38}, {"id": 9, "year": 2012, "event": "AlexNet突破", "description": "AlexNet在ImageNet竞赛中取得突破", "person": "Alex Krizhevsky", "source": "arXiv", "link": "https://arxiv.org/abs/1904.02839", "size": 36}, {"id": 10, "year": 2014, "event": "GANs提出", "description": "Ian Goodfellow提出生成对抗网络", "person": "Ian Goodfellow", "source": "arXiv", "link": "https://arxiv.org/abs/1406.2661", "size": 35}, {"id": 11, "year": 2015, "event": "ResNet提出", "description": "微软提出ResNet，解决深度网络训练问题", "person": "何恺明等", "source": "arXiv", "link": "https://arxiv.org/abs/1512.03385", "size": 34}, {"id": 12, "year": 2017, "event": "Transformer提出", "description": "Google提出Transformer架构", "person": "Vaswani等", "source": "arXiv", "link": "https://arxiv.org/abs/1706.03762", "size": 40}, {"id": 13, "year": 2018, "event": "BERT发布", "description": "Google发布BERT预训练模型", "person": "Devlin等", "source": "arXiv", "link": "https://arxiv.org/abs/1810.04805", "size": 38}, {"id": 14, "year": 2019, "event": "GPT-2发布", "description": "OpenAI发布GPT-2语言模型", "person": "OpenAI", "source": "GitHub", "link": "https://github.com/openai/gpt-2", "size": 36}, {"id": 15, "year": 2020, "event": "GPT-3发布", "description": "OpenAI发布GPT-3，1750亿参数", "person": "OpenAI", "source": "arXiv", "link": "https://arxiv.org/abs/2005.14165", "size": 42}, {"id": 16, "year": 2021, "event": "DALL·E发布", "description": "OpenAI发布DALL·E图像生成模型", "person": "OpenAI", "source": "arXiv", "link": "https://arxiv.org/abs/2102.12092", "size": 34}, {"id": 17, "year": 2022, "event": "ChatGPT发布", "description": "OpenAI发布ChatGPT，引发AI热潮", "person": "OpenAI", "source": "Wikipedia", "link": "https://en.wikipedia.org/wiki/ChatGPT", "size": 45}, {"id": 18, "year": 2023, "event": "GPT-4发布", "description": "OpenAI发布GPT-4，多模态能力", "person": "OpenAI", "source": "arXiv", "link": "https://arxiv.org/abs/2303.08774", "size": 44}, {"id": 19, "year": 2024, "event": "多模态大模型", "description": "多模态大模型成为主流", "person": "多个团队", "source": "arXiv", "link": "https://arxiv.org/abs/2401.00000", "size": 38}, {"id": 20, "year": 2025, "event": "AI Agent兴起", "description": "AI Agent成为新热点", "person": "多个团队", "source": "GitHub", "link": "https://github.com/microsoft/autogen", "size": 36}];
+        var edges = [{"source": 1, "target": 2, "relation": "概念基础", "year_diff": 6}, {"source": 2, "target": 3, "relation": "早期探索", "year_diff": 2}, {"source": 3, "target": 4, "relation": "局限性暴露", "year_diff": 11}, {"source": 4, "target": 5, "relation": "转向专家系统", "year_diff": 11}, {"source": 5, "target": 6, "relation": "神经网络复兴", "year_diff": 4}, {"source": 6, "target": 7, "relation": "序列建模改进", "year_diff": 11}, {"source": 7, "target": 8, "relation": "深度学习突破", "year_diff": 9}, {"source": 8, "target": 9, "relation": "视觉突破", "year_diff": 6}, {"source": 9, "target": 10, "relation": "生成模型发展", "year_diff": 2}, {"source": 9, "target": 11, "relation": "网络架构改进", "year_diff": 3}, {"source": 11, "target": 12, "relation": "注意力机制", "year_diff": 2}, {"source": 12, "target": 13, "relation": "预训练模型", "year_diff": 1}, {"source": 12, "target": 14, "relation": "语言模型", "year_diff": 2}, {"source": 13, "target": 15, "relation": "规模扩展", "year_diff": 2}, {"source": 14, "target": 15, "relation": "规模扩展", "year_diff": 1}, {"source": 15, "target": 16, "relation": "多模态扩展", "year_diff": 1}, {"source": 15, "target": 17, "relation": "对话系统", "year_diff": 2}, {"source": 17, "target": 18, "relation": "能力提升", "year_diff": 1}, {"source": 18, "target": 19, "relation": "多模态发展", "year_diff": 1}, {"source": 19, "target": 20, "relation": "Agent兴起", "year_diff": 1}, {"source": 10, "target": 16, "relation": "生成模型应用", "year_diff": 7}, {"source": 6, "target": 9, "relation": "深度学习基础", "year_diff": 26}];
+        
+        var nodeCount = nodes.length;
+        var radius = 25;
+        
+        var nodeTrace = {
+            x: nodes.map((node, i) => Math.cos(2 * Math.PI * i / nodeCount) * radius),
+            y: nodes.map((node, i) => Math.sin(2 * Math.PI * i / nodeCount) * radius),
+            mode: 'markers+text',
+            type: 'scatter',
+            text: nodes.map(node => node.event),
+            textposition: 'top center',
+            marker: {
+                size: nodes.map(node => node.size || 20),
+                color: nodes.map(node => {
+                    var colors = {
+                        'arXiv': '#FF6B6B',
+                        'GitHub': '#4ECDC4',
+                        'Wikipedia': '#45B7D1',
+                        'Description': '#96CEB4'
+                    };
+                    return colors[node.source] || '#96CEB4';
+                }),
+                line: { color: 'white', width: 3 }
+            },
+            hoverinfo: 'text',
+            hovertext: nodes.map(node => node.event + ' (' + node.year + ')'),
+            customdata: nodes
+        };
+        
+        var edgeTraces = [];
+        edges.forEach(function(edge) {
+            var sourceNode = nodes.find(n => n.id === edge.source);
+            var targetNode = nodes.find(n => n.id === edge.target);
+            
+            if (sourceNode && targetNode) {
+                var sourceIndex = nodes.indexOf(sourceNode);
+                var targetIndex = nodes.indexOf(targetNode);
+                
+                var edgeTrace = {
+                    x: [
+                        Math.cos(2 * Math.PI * sourceIndex / nodeCount) * radius,
+                        Math.cos(2 * Math.PI * targetIndex / nodeCount) * radius
+                    ],
+                    y: [
+                        Math.sin(2 * Math.PI * sourceIndex / nodeCount) * radius,
+                        Math.sin(2 * Math.PI * targetIndex / nodeCount) * radius
+                    ],
+                    mode: 'lines',
+                    type: 'scatter',
+                    line: { color: '#888', width: 2 },
+                    hoverinfo: 'text',
+                    hovertext: edge.relation,
+                    showlegend: false
+                };
+                
+                edgeTraces.push(edgeTrace);
+            }
+        });
+        
+        var allTraces = [...edgeTraces, nodeTrace];
+        
+        var layout = {
+            title: '人工智能发展史 知识图谱',
+            showlegend: false,
+            hovermode: 'closest',
+            height: 700,
+            margin: {l: 50, r: 50, t: 50, b: 50},
+            xaxis: {showgrid: false, zeroline: false, showticklabels: false},
+            yaxis: {showgrid: false, zeroline: false, showticklabels: false}
+        };
+        
+        Plotly.newPlot('graph', allTraces, layout);
+        
+        document.getElementById('graph').on('plotly_click', function(data) {
+            if (data.points[0].curveNumber === edgeTraces.length) {
+                var node = data.points[0].customdata;
+                
+                var infoDiv = document.getElementById('node-info');
+                infoDiv.innerHTML = '<h2>' + node.event + ' (' + node.year + ')</h2>' +
+                                   '<p><strong>描述:</strong> ' + (node.description || '无') + '</p>' +
+                                   '<p><strong>来源:</strong> ' + (node.source || '未知') + '</p>' +
+                                   '<p><strong>人物:</strong> ' + (node.person || '未知') + '</p>';
+                infoDiv.classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>

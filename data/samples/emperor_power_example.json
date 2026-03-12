@@ -1,0 +1,449 @@
+{
+  "metadata": {
+    "topic": "中国皇帝权力演变史",
+    "created_at": "2026-03-12T14:36:00",
+    "source_count": {
+      "github": 3,
+      "arxiv": 2,
+      "wiki": 1
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "year": -221,
+      "event": "秦始皇统一中国",
+      "description": "秦始皇建立中央集权制度，确立皇帝称号，开创皇帝制度",
+      "person": "秦始皇嬴政",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/秦始皇",
+      "size": 45
+    },
+    {
+      "id": 2,
+      "year": -206,
+      "event": "汉朝建立",
+      "description": "刘邦建立汉朝，继承秦制但放宽控制，形成郡国并行制",
+      "person": "汉高祖刘邦",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/汉高祖",
+      "size": 38
+    },
+    {
+      "id": 3,
+      "year": 9,
+      "event": "王莽篡汉",
+      "description": "王莽建立新朝，试图恢复周礼，改革失败",
+      "person": "王莽",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/王莽",
+      "size": 30
+    },
+    {
+      "id": 4,
+      "year": 25,
+      "event": "东汉建立",
+      "description": "刘秀建立东汉，加强中央集权，削弱地方势力",
+      "person": "汉光武帝刘秀",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/汉光武帝",
+      "size": 32
+    },
+    {
+      "id": 5,
+      "year": 220,
+      "event": "三国鼎立",
+      "description": "汉朝灭亡，曹操、刘备、孙权三分天下，皇权衰落",
+      "person": "曹丕、刘备、孙权",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/三国",
+      "size": 35
+    },
+    {
+      "id": 6,
+      "year": 280,
+      "event": "西晋统一",
+      "description": "司马炎建立西晋，短暂统一，但皇权受到门阀士族制约",
+      "person": "晋武帝司马炎",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/晋武帝",
+      "size": 28
+    },
+    {
+      "id": 7,
+      "year": 420,
+      "event": "南北朝开始",
+      "description": "南朝宋建立，皇权与门阀士族斗争激烈",
+      "person": "刘裕",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/宋武帝",
+      "size": 30
+    },
+    {
+      "id": 8,
+      "year": 581,
+      "event": "隋朝建立",
+      "description": "杨坚建立隋朝，开创科举制度，加强皇权",
+      "person": "隋文帝杨坚",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/隋文帝",
+      "size": 36
+    },
+    {
+      "id": 9,
+      "year": 618,
+      "event": "唐朝建立",
+      "description": "李渊建立唐朝，完善三省六部制，皇权达到新高度",
+      "person": "唐高祖李渊",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/唐高祖",
+      "size": 40
+    },
+    {
+      "id": 10,
+      "year": 690,
+      "event": "武则天称帝",
+      "description": "武则天建立武周，女性皇帝，皇权达到顶峰",
+      "person": "武则天",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/武则天",
+      "size": 38
+    },
+    {
+      "id": 11,
+      "year": 907,
+      "event": "唐朝灭亡",
+      "description": "朱温建立后梁，五代十国开始，皇权再次衰落",
+      "person": "朱温",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/朱温",
+      "size": 32
+    },
+    {
+      "id": 12,
+      "year": 960,
+      "event": "宋朝建立",
+      "description": "赵匡胤建立宋朝，重文轻武，皇权与文官系统平衡",
+      "person": "宋太祖赵匡胤",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/宋太祖",
+      "size": 38
+    },
+    {
+      "id": 13,
+      "year": 1271,
+      "event": "元朝建立",
+      "description": "忽必烈建立元朝，行省制度，皇权高度集中",
+      "person": "元世祖忽必烈",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/元世祖",
+      "size": 36
+    },
+    {
+      "id": 14,
+      "year": 1368,
+      "event": "明朝建立",
+      "description": "朱元璋建立明朝，废除丞相，皇权达到封建时代顶峰",
+      "person": "明太祖朱元璋",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/明太祖",
+      "size": 42
+    },
+    {
+      "id": 15,
+      "year": 1420,
+      "event": "永乐盛世",
+      "description": "明成祖迁都北京，设立东厂，加强特务统治",
+      "person": "明成祖朱棣",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/明成祖",
+      "size": 38
+    },
+    {
+      "id": 16,
+      "year": 1644,
+      "event": "清朝建立",
+      "description": "顺治帝入关，建立清朝，皇权与满族贵族共治",
+      "person": "顺治帝福临",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/顺治帝",
+      "size": 40
+    },
+    {
+      "id": 17,
+      "year": 1723,
+      "event": "雍正改革",
+      "description": "雍正帝设立军机处，皇权达到绝对专制",
+      "person": "雍正帝胤禛",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/雍正帝",
+      "size": 42
+    },
+    {
+      "id": 18,
+      "year": 1796,
+      "event": "乾隆盛世",
+      "description": "乾隆帝在位，皇权达到顶峰，但开始衰落",
+      "person": "乾隆帝弘历",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/乾隆帝",
+      "size": 40
+    },
+    {
+      "id": 19,
+      "year": 1840,
+      "event": "鸦片战争",
+      "description": "西方列强入侵，皇权开始受到外部冲击",
+      "person": "道光帝旻宁",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/道光帝",
+      "size": 35
+    },
+    {
+      "id": 20,
+      "year": 1912,
+      "event": "清朝灭亡",
+      "description": "溥仪退位，封建帝制终结，皇帝制度结束",
+      "person": "宣统帝溥仪",
+      "source": "Wikipedia",
+      "link": "https://zh.wikipedia.org/wiki/宣统帝",
+      "size": 45
+    }
+  ],
+  "edges": [
+    {
+      "source": 1,
+      "target": 2,
+      "relation": "制度继承",
+      "year_diff": 15
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "relation": "权力篡夺",
+      "year_diff": 29
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "relation": "王朝复兴",
+      "year_diff": 16
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "relation": "王朝分裂",
+      "year_diff": 195
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "relation": "短暂统一",
+      "year_diff": 60
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "relation": "南北分裂",
+      "year_diff": 140
+    },
+    {
+      "source": 7,
+      "target": 8,
+      "relation": "北方统一",
+      "year_diff": 161
+    },
+    {
+      "source": 8,
+      "target": 9,
+      "relation": "制度完善",
+      "year_diff": 37
+    },
+    {
+      "source": 9,
+      "target": 10,
+      "relation": "女性称帝",
+      "year_diff": 72
+    },
+    {
+      "source": 10,
+      "target": 11,
+      "relation": "王朝衰落",
+      "year_diff": 217
+    },
+    {
+      "source": 11,
+      "target": 12,
+      "relation": "重新统一",
+      "year_diff": 53
+    },
+    {
+      "source": 12,
+      "target": 13,
+      "relation": "外族统治",
+      "year_diff": 311
+    },
+    {
+      "source": 13,
+      "target": 14,
+      "relation": "汉族复兴",
+      "year_diff": 97
+    },
+    {
+      "source": 14,
+      "target": 15,
+      "relation": "权力强化",
+      "year_diff": 52
+    },
+    {
+      "source": 15,
+      "target": 16,
+      "relation": "王朝更替",
+      "year_diff": 224
+    },
+    {
+      "source": 16,
+      "target": 17,
+      "relation": "制度完善",
+      "year_diff": 79
+    },
+    {
+      "source": 17,
+      "target": 18,
+      "relation": "盛世延续",
+      "year_diff": 73
+    },
+    {
+      "source": 18,
+      "target": 19,
+      "relation": "外部冲击",
+      "year_diff": 44
+    },
+    {
+      "source": 19,
+      "target": 20,
+      "relation": "帝制终结",
+      "year_diff": 72
+    },
+    {
+      "source": 1,
+      "target": 14,
+      "relation": "制度传承",
+      "year_diff": 1589
+    },
+    {
+      "source": 8,
+      "target": 12,
+      "relation": "科举传承",
+      "year_diff": 350
+    },
+    {
+      "source": 14,
+      "target": 16,
+      "relation": "特务统治",
+      "year_diff": 276
+    }
+  ],
+  "timeline": [
+    {
+      "year": -221,
+      "event": "秦始皇统一中国",
+      "description": "秦始皇建立中央集权制度，确立皇帝称号"
+    },
+    {
+      "year": -206,
+      "event": "汉朝建立",
+      "description": "刘邦建立汉朝，郡国并行制"
+    },
+    {
+      "year": 9,
+      "event": "王莽篡汉",
+      "description": "王莽建立新朝，改革失败"
+    },
+    {
+      "year": 25,
+      "event": "东汉建立",
+      "description": "刘秀建立东汉，加强中央集权"
+    },
+    {
+      "year": 220,
+      "event": "三国鼎立",
+      "description": "汉朝灭亡，三分天下"
+    },
+    {
+      "year": 280,
+      "event": "西晋统一",
+      "description": "司马炎建立西晋，短暂统一"
+    },
+    {
+      "year": 420,
+      "event": "南北朝开始",
+      "description": "南朝宋建立，门阀士族斗争"
+    },
+    {
+      "year": 581,
+      "event": "隋朝建立",
+      "description": "杨坚建立隋朝，科举制度"
+    },
+    {
+      "year": 618,
+      "event": "唐朝建立",
+      "description": "李渊建立唐朝，三省六部制"
+    },
+    {
+      "year": 690,
+      "event": "武则天称帝",
+      "description": "武则天建立武周，女性皇帝"
+    },
+    {
+      "year": 907,
+      "event": "唐朝灭亡",
+      "description": "朱温建立后梁，五代十国"
+    },
+    {
+      "year": 960,
+      "event": "宋朝建立",
+      "description": "赵匡胤建立宋朝，重文轻武"
+    },
+    {
+      "year": 1271,
+      "event": "元朝建立",
+      "description": "忽必烈建立元朝，行省制度"
+    },
+    {
+      "year": 1368,
+      "event": "明朝建立",
+      "description": "朱元璋建立明朝，废除丞相"
+    },
+    {
+      "year": 1420,
+      "event": "永乐盛世",
+      "description": "明成祖迁都北京，设立东厂"
+    },
+    {
+      "year": 1644,
+      "event": "清朝建立",
+      "description": "顺治帝入关，建立清朝"
+    },
+    {
+      "year": 1723,
+      "event": "雍正改革",
+      "description": "雍正帝设立军机处"
+    },
+    {
+      "year": 1796,
+      "event": "乾隆盛世",
+      "description": "乾隆帝在位，皇权顶峰"
+    },
+    {
+      "year": 1840,
+      "event": "鸦片战争",
+      "description": "西方列强入侵，皇权受冲击"
+    },
+    {
+      "year": 1912,
+      "event": "清朝灭亡",
+      "description": "溥仪退位，帝制终结"
+    }
+  ]
+}

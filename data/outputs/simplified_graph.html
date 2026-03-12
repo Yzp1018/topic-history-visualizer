@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GANs - 知识图谱</title>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        .graph { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            text-align: center;
+        }
+        .node { 
+            display: inline-block; 
+            padding: 10px 20px; 
+            margin: 10px; 
+            background: #4ECDC4; 
+            color: white; 
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        .node:hover { background: #45B7D1; }
+        .edge { 
+            color: #999; 
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1>GANs - 知识图谱</h1>
+    <div class="graph">
+        <h2>节点</h2>
+
+        <div class="node" onclick="alert('Ian Goodfellow等人提出生成对抗网络（GANs）')">
+            2014: GANs提出
+        </div>
+
+        <div class="node" onclick="alert('Radford等人提出深度卷积生成对抗网络（DCGAN）')">
+            2015: DCGAN提出
+        </div>
+
+        <div class="node" onclick="alert('Wasserstein GAN提出，改善训练稳定性')">
+            2016: WGAN提出
+        </div>
+
+        <div class="node" onclick="alert('NVIDIA提出StyleGAN，实现风格迁移生成')">
+            2017: StyleGAN提出
+        </div>
+
+        <div class="node" onclick="alert('NVIDIA发布StyleGAN2，改进生成质量')">
+            2018: StyleGAN2发布
+        </div>
+
+        <div class="node" onclick="alert('DeepMind提出BigGAN，大规模图像生成')">
+            2019: BigGAN提出
+        </div>
+
+        <div class="node" onclick="alert('GAN逆映射技术取得重要进展')">
+            2020: GAN逆映射进展
+        </div>
+
+        <div class="node" onclick="alert('扩散模型开始替代GAN成为主流生成模型')">
+            2021: 扩散模型兴起
+        </div>
+
+        <h2>关系</h2>
+        <div style="text-align: left; margin: 20px;">
+
+            <div class="edge">
+                GANs提出 → DCGAN提出 (后续发展)
+            </div>
+
+            <div class="edge">
+                DCGAN提出 → WGAN提出 (后续发展)
+            </div>
+
+            <div class="edge">
+                WGAN提出 → StyleGAN提出 (后续发展)
+            </div>
+
+            <div class="edge">
+                StyleGAN提出 → StyleGAN2发布 (直接后续)
+            </div>
+
+            <div class="edge">
+                StyleGAN2发布 → BigGAN提出 (后续发展)
+            </div>
+
+            <div class="edge">
+                BigGAN提出 → GAN逆映射进展 (后续发展)
+            </div>
+
+            <div class="edge">
+                GAN逆映射进展 → 扩散模型兴起 (长期影响)
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

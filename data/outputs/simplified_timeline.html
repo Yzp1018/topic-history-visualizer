@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GANs - 时间轴</title>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        .timeline { max-width: 800px; margin: 0 auto; }
+        .event { 
+            padding: 10px; 
+            margin: 10px 0; 
+            background: #f0f0f0; 
+            border-left: 4px solid #4ECDC4;
+            cursor: pointer;
+        }
+        .event:hover { background: #e0e0e0; }
+        .year { font-weight: bold; color: #333; }
+        .title { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>GANs - 发展时间轴</h1>
+    <div class="timeline">
+
+        <div class="event" onclick="alert('Ian Goodfellow等人提出生成对抗网络（GANs）')">
+            <span class="year">2014</span> - 
+            <span class="title">GANs提出</span>
+        </div>
+
+        <div class="event" onclick="alert('Radford等人提出深度卷积生成对抗网络（DCGAN）')">
+            <span class="year">2015</span> - 
+            <span class="title">DCGAN提出</span>
+        </div>
+
+        <div class="event" onclick="alert('Wasserstein GAN提出，改善训练稳定性')">
+            <span class="year">2016</span> - 
+            <span class="title">WGAN提出</span>
+        </div>
+
+        <div class="event" onclick="alert('NVIDIA提出StyleGAN，实现风格迁移生成')">
+            <span class="year">2017</span> - 
+            <span class="title">StyleGAN提出</span>
+        </div>
+
+        <div class="event" onclick="alert('NVIDIA发布StyleGAN2，改进生成质量')">
+            <span class="year">2018</span> - 
+            <span class="title">StyleGAN2发布</span>
+        </div>
+
+        <div class="event" onclick="alert('DeepMind提出BigGAN，大规模图像生成')">
+            <span class="year">2019</span> - 
+            <span class="title">BigGAN提出</span>
+        </div>
+
+        <div class="event" onclick="alert('GAN逆映射技术取得重要进展')">
+            <span class="year">2020</span> - 
+            <span class="title">GAN逆映射进展</span>
+        </div>
+
+        <div class="event" onclick="alert('扩散模型开始替代GAN成为主流生成模型')">
+            <span class="year">2021</span> - 
+            <span class="title">扩散模型兴起</span>
+        </div>
+
+    </div>
+</body>
+</html>
